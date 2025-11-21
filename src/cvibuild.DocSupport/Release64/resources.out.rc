@@ -1,0 +1,94 @@
+#pragma code_page(65001)
+#include "C:\Program Files (x86)\National Instruments\Shared\MSDTRedistributables\SDKHeaderFiles\8.1\winver.h"
+
+
+2 24 "c:\\Users\\Public\\Documents\\National Instruments\\TestStand 2023 (64-bit)\\Components\\Tools\\DocGen\\cvibuild.DocSupport\\Release64\\manifest.xml"
+
+
+STRINGTABLE DISCARDABLE
+BEGIN
+  65535  ""
+END
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 3,0,0,8230
+ PRODUCTVERSION 3,0,0,8230
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0L
+ FILEOS VOS__WINDOWS32
+ FILETYPE VFT_DLL
+ FILESUBTYPE VFT_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "Built on 11/19/2025 at 10:23:28\0"
+            VALUE "CompanyName", "[YourCompanyHere]\0"
+            VALUE "FileDescription", "DocSupport (Release x64)\0"
+            VALUE "FileVersion", "3.0.0.8230\0"
+            VALUE "InternalName", "DocSupport\0"
+            VALUE "LegalCopyright", "[YourCopyrightHere]\0"
+            VALUE "OriginalFilename", "DocSupport.dll\0"
+            VALUE "ProductName", "[YourProductNameHere]\0"
+            VALUE "ProductVersion", "[YourProductVersionHere]\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x4b0
+    END
+END
+1 typelib "c:\\Users\\Public\\Documents\\National Instruments\\TestStand 2023 (64-bit)\\Components\\Tools\\DocGen\\cvibuild.DocSupport\\Release64\\typelib.odl.tlb"
+docdlgs.uir UIRFileType "c:\\Users\\Public\\Documents\\National Instruments\\TestStand 2023 (64-bit)\\Components\\Tools\\DocGen\\docdlgs.uir"
+
+CVIDLLexports CVIDLLprototypes
+{
+   "void DiscardDocProgressDlg() __declspec(dllexport);"
+   "\n",
+   "int DisplayDocDlg(CAObjHandle context, CAObjHandle docOptions) __declspec(dllexport);"
+   "\n",
+   "int DocDialog_ConfigPanelCallback(int panel, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_FileFmtChange(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_OnBrowseDestFile(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_OnCancel(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_OnHelp(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_OnOk(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_OnShowElementsCheck(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "int DocDialog_PollDocExecutionState(int panel, int control, int event, void *callbackData, int eventData1, int eventData2);"
+   "\n",
+   "void GetCharsetHTMLMetaString(char resultStrBuf[1024]) __declspec(dllexport);"
+   "\n",
+   "int GetStepDescription(CAObjHandle step, CAObjHandle stringObjToStoreResult) __declspec(dllexport);"
+   "\n",
+   "int GetStepTypeName(CAObjHandle step, CAObjHandle stringObjToStoreResult, int *isNIStepType) __declspec(dllexport);"
+   "\n",
+   "int ReadDocOptionDefaults(CAObjHandle engine, CAObjHandle docOptions) __declspec(dllexport);"
+   "\n",
+   "int SaveDocToFile(CAObjHandle context, CAObjHandle engine, char *docResult, char *fileExt) __declspec(dllexport);"
+   "\n",
+   "int SaveDocToFileEx(CAObjHandle context, CAObjHandle engine, char *docResult, char *filePath) __declspec(dllexport);"
+   "\n",
+   "int ShowDocProgressDlg(CAObjHandle engine) __declspec(dllexport);"
+   "\n",
+   "int UpdateDocProgressDlg(int percentDone, int *userCancelled) __declspec(dllexport);"
+   "\n",
+   "int UpdateDocProgressPercent(double percentDone) __declspec(dllexport);"
+   "\n",
+   "int UpdateDocProgressText(char *newText) __declspec(dllexport);"
+   "\n",
+   "int UpdateDocProgressTextAndPercent(char *newText, double percentDone) __declspec(dllexport);"
+   "\n",
+   "int WordWrapString(int maxLineLen, int numIndentChars, char *srcString, CAObjHandle stringObjToStoreResult, int *numLines) __declspec(dllexport);"
+   "\n",
+   "int WriteDocOptionDefaults(CAObjHandle engine, CAObjHandle docOptions) __declspec(dllexport);"
+   "\n",
+   "\0"
+}

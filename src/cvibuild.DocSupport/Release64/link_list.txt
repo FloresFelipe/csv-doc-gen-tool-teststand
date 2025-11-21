@@ -1,0 +1,15 @@
+SaveDocToFileEx
+UpdateDocProgressDlg
+DiscardDocProgressDlg
+SaveDocToFile
+ShowDocProgressDlg
+GetStepTypeName
+GetStepDescription
+DisplayDocDlg
+UpdateDocProgressText
+UpdateDocProgressPercent
+UpdateDocProgressTextAndPercent
+WordWrapString
+GetCharsetHTMLMetaString
+ReadDocOptionDefaults
+WriteDocOptionDefaults

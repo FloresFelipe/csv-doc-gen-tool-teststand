@@ -1,0 +1,769 @@
+﻿<Solution xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://schemas.datacontract.org/2004/07/NationalInstruments.PackageBuilder.Engine">
+    <Name>TS_CSV_DOCGEN_TOOL</Name>
+    <SourceItems>
+        <SourceItem z:Id="i2">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\distribution\TS_CSV_DOCGEN_TOOL.pbs</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i3">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\docs\README.md</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i4">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\resources\CSV_DocGen_Menu.ini</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i5">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\resources\CSV_DocGen_Strings.ini</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i6">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\BuildStep.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i7">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallCC.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i8">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallClang.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i9">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallLink.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i10">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallMidl.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i11">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallPreLink.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i12">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CallRC.bat</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i13">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CC_no_dep_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i14">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\CC_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i15">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\Clang_no_dep_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i16">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\Clang_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i17">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\dependencies.lnk.in</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i18">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\dlldependencies.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i19">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.c.declinfo</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i20">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.c.declinfo.out</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i21">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.h.declinfo</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i22">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.h.declinfo.out</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i23">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.h.hmacros</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i24">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.h.hmacros.out</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i25">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.obj</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i26">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\doc.obj.cvidefprots</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i27">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\DocSupport.dll</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i28">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\DocSupport.lib</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i29">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\easytab.obj</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i30">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\easytab.obj.cvidefprots</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i31">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\Jamfile</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i32">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\Jamfile_instr</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i33">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\link_list.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i34">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\link_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i35">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\linkerlicensing.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i36">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\linkersummary.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i37">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\manifest.xml</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i38">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\midl.out</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i39">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\moduledependencies.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i40">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\PreLink.out</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i41">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\prelink_options.txt</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i42">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\resources.in.rc</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i43">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\resources.out.rc</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i44">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\resources.res</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i45">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\template.odl</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i46">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\typelib.odl</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i47">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64\typelib.odl.tlb</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i48">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\doc.c</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i49">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\doc.fp</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i50">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\doc.h</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i51">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docdlgs.h</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i52">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docdlgs.uir</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i53">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\DocSupport.cws</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i54">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\DocSupport.prj</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i55">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\x64\DocSupport.dll</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i56">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\x64\DocSupport.lib</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i57">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\x64\msvc64\DocSupport.lib</RelativePath>
+            <DependentItems />
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i58">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\distribution</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i2" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i59">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\docs</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i3" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i60">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docgen.seq</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i55" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i61">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docgen_csv.seq</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i55" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i62">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docgen_html.seq</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i55" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i63">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\docgen_txt.seq</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i55" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i64">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\x64\msvc64</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i57" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i65">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\resources</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i4" />
+                <SourceItem z:Ref="i5" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i66">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport\Release64</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i6" />
+                <SourceItem z:Ref="i7" />
+                <SourceItem z:Ref="i8" />
+                <SourceItem z:Ref="i9" />
+                <SourceItem z:Ref="i10" />
+                <SourceItem z:Ref="i11" />
+                <SourceItem z:Ref="i12" />
+                <SourceItem z:Ref="i13" />
+                <SourceItem z:Ref="i14" />
+                <SourceItem z:Ref="i15" />
+                <SourceItem z:Ref="i16" />
+                <SourceItem z:Ref="i17" />
+                <SourceItem z:Ref="i18" />
+                <SourceItem z:Ref="i19" />
+                <SourceItem z:Ref="i20" />
+                <SourceItem z:Ref="i21" />
+                <SourceItem z:Ref="i22" />
+                <SourceItem z:Ref="i23" />
+                <SourceItem z:Ref="i24" />
+                <SourceItem z:Ref="i25" />
+                <SourceItem z:Ref="i26" />
+                <SourceItem z:Ref="i27" />
+                <SourceItem z:Ref="i28" />
+                <SourceItem z:Ref="i29" />
+                <SourceItem z:Ref="i30" />
+                <SourceItem z:Ref="i31" />
+                <SourceItem z:Ref="i32" />
+                <SourceItem z:Ref="i35" />
+                <SourceItem z:Ref="i36" />
+                <SourceItem z:Ref="i33" />
+                <SourceItem z:Ref="i34" />
+                <SourceItem z:Ref="i37" />
+                <SourceItem z:Ref="i38" />
+                <SourceItem z:Ref="i39" />
+                <SourceItem z:Ref="i40" />
+                <SourceItem z:Ref="i41" />
+                <SourceItem z:Ref="i42" />
+                <SourceItem z:Ref="i43" />
+                <SourceItem z:Ref="i44" />
+                <SourceItem z:Ref="i45" />
+                <SourceItem z:Ref="i46" />
+                <SourceItem z:Ref="i47" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i67">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\cvibuild.DocSupport</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i66" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i68">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src\x64</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i56" />
+                <SourceItem z:Ref="i64" />
+                <SourceItem z:Ref="i55" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i69">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand\src</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i48" />
+                <SourceItem z:Ref="i49" />
+                <SourceItem z:Ref="i50" />
+                <SourceItem z:Ref="i51" />
+                <SourceItem z:Ref="i52" />
+                <SourceItem z:Ref="i60" />
+                <SourceItem z:Ref="i61" />
+                <SourceItem z:Ref="i62" />
+                <SourceItem z:Ref="i63" />
+                <SourceItem z:Ref="i53" />
+                <SourceItem z:Ref="i54" />
+                <SourceItem z:Ref="i67" />
+                <SourceItem z:Ref="i68" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+        <SourceItem z:Id="i70">
+            <PluginConfigurationOptions />
+            <RelativePath>[BootVolume]\Temp\csv-docgen-tool-teststand</RelativePath>
+            <DependentItems>
+                <SourceItem z:Ref="i58" />
+                <SourceItem z:Ref="i59" />
+                <SourceItem z:Ref="i65" />
+                <SourceItem z:Ref="i69" />
+            </DependentItems>
+            <IsDiscoverable>true</IsDiscoverable>
+        </SourceItem>
+    </SourceItems>
+    <InputSourceItems>
+        <SourceItem z:Ref="i70" />
+    </InputSourceItems>
+    <Distributions>
+        <Distribution z:Id="i71" i:type="Package">
+            <DistributionItems>
+                <DistributionItem z:Id="i72" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Setup</DestinationRelativePath>
+                    <Name>Setup</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i73" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Setup\ToolMenusToInstall</DestinationRelativePath>
+                    <Name>ToolMenusToInstall</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i74" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components</DestinationRelativePath>
+                    <Name>Components</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i75" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools</DestinationRelativePath>
+                    <Name>Tools</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i76" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Language</DestinationRelativePath>
+                    <Name>Language</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i77" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Language\English</DestinationRelativePath>
+                    <Name>English</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i78" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Setup\ToolMenusToInstall\CSV_DocGen_Menu.ini</DestinationRelativePath>
+                    <Name>CSV_DocGen_Menu.ini</Name>
+                    <SourceItem z:Ref="i4" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i79" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Language\English\CSV_DocGen_Strings.ini</DestinationRelativePath>
+                    <Name>CSV_DocGen_Strings.ini</Name>
+                    <SourceItem z:Ref="i5" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i80" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\doc.c</DestinationRelativePath>
+                    <Name>doc.c</Name>
+                    <SourceItem z:Ref="i48" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i81" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen</DestinationRelativePath>
+                    <Name>CSVDocGen</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+                <DistributionItem z:Id="i82" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\doc.fp</DestinationRelativePath>
+                    <Name>doc.fp</Name>
+                    <SourceItem z:Ref="i49" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i83" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\doc.h</DestinationRelativePath>
+                    <Name>doc.h</Name>
+                    <SourceItem z:Ref="i50" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i84" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docdlgs.h</DestinationRelativePath>
+                    <Name>docdlgs.h</Name>
+                    <SourceItem z:Ref="i51" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i85" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docdlgs.uir</DestinationRelativePath>
+                    <Name>docdlgs.uir</Name>
+                    <SourceItem z:Ref="i52" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i86" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docgen.seq</DestinationRelativePath>
+                    <Name>docgen.seq</Name>
+                    <SourceItem z:Ref="i60" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i87" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docgen_csv.seq</DestinationRelativePath>
+                    <Name>docgen_csv.seq</Name>
+                    <SourceItem z:Ref="i61" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i88" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docgen_html.seq</DestinationRelativePath>
+                    <Name>docgen_html.seq</Name>
+                    <SourceItem z:Ref="i62" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i89" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\docgen_txt.seq</DestinationRelativePath>
+                    <Name>docgen_txt.seq</Name>
+                    <SourceItem z:Ref="i63" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i90" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\DocSupport.cws</DestinationRelativePath>
+                    <Name>DocSupport.cws</Name>
+                    <SourceItem z:Ref="i53" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i91" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\DocSupport.prj</DestinationRelativePath>
+                    <Name>DocSupport.prj</Name>
+                    <SourceItem z:Ref="i54" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i92" i:type="DistributionFileItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\x64\DocSupport.dll</DestinationRelativePath>
+                    <Name>DocSupport.dll</Name>
+                    <SourceItem z:Ref="i55" />
+                    <PluginConfigurationOptions />
+                    <ProcessDuringStaging>true</ProcessDuringStaging>
+                </DistributionItem>
+                <DistributionItem z:Id="i93" i:type="DistributionDirectoryItem">
+                    <DestinationRelativePath>[TestStand Public Documents]\Components\Tools\CSVDocGen\x64</DestinationRelativePath>
+                    <Name>x64</Name>
+                    <SourceItem i:nil="true" />
+                </DistributionItem>
+            </DistributionItems>
+            <Name>Sequence File Documentation Tool (CSV Support - PoC) - TestStand 2023 (64-bit)</Name>
+            <OutputDirectory>..\..\Packages</OutputDirectory>
+            <PluginConfigurationOptions />
+            <PrebuildAnalysisEnabled>true</PrebuildAnalysisEnabled>
+            <Architecture>windows_x64</Architecture>
+            <AutoIncrementVersion>Build</AutoIncrementVersion>
+            <BuildStatus z:Id="i94">
+                <BuildEverSuccessful>true</BuildEverSuccessful>
+                <FileName>seqfile-documentation-tool-csv-teststand-2023-x64_1.0.0.0_windows_x64.nipkg</FileName>
+                <Version>1.0.0.0</Version>
+            </BuildStatus>
+            <CompanyName>MyCompany</CompanyName>
+            <CustomExecutes>
+                <CustomExecute z:Id="i95">
+                    <Arguments>/c powershell -Command "Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show('TestStand needs to be restarted to load the new tool.', 'Restart Required', 'OK', 'Information')"</Arguments>
+                    <ExeName>cmd.exe</ExeName>
+                    <HideConsoleWindow>true</HideConsoleWindow>
+                    <IgnoreErrors>false</IgnoreErrors>
+                    <RootLogicalName>[System (32-bit)]</RootLogicalName>
+                    <Schedule>Postall</Schedule>
+                    <Step>Install</Step>
+                    <Wait>false</Wait>
+                </CustomExecute>
+                <CustomExecute z:Id="i96">
+                    <Arguments>/c powershell -Command "Add-Type -AssemblyName PresentationFramework; [System.Windows.MessageBox]::Show('TestStand needs to be restarted to load the new tool.', 'Restart Required', 'OK', 'Information')"</Arguments>
+                    <ExeName>cmd.exe</ExeName>
+                    <HideConsoleWindow>true</HideConsoleWindow>
+                    <IgnoreErrors>false</IgnoreErrors>
+                    <RootLogicalName>[System (32-bit)]</RootLogicalName>
+                    <Schedule>Postall</Schedule>
+                    <Step>Uninstall</Step>
+                    <Wait>false</Wait>
+                </CustomExecute>
+            </CustomExecutes>
+            <Description>Sequence file documentation tool with support for CSV (tab-delimited)</Description>
+            <DisplayName>Sequence File Documentation Tool (CSV Support - PoC) - TestStand 2023 (64-bit)</DisplayName>
+            <FileName>seqfile-documentation-tool-csv-teststand-2023-x64_1.0.0.1_windows_x64.nipkg</FileName>
+            <Homepage>www.ni.com</Homepage>
+            <MaintainerEmail>felipe.flores@emerson.com</MaintainerEmail>
+            <MaintainerName>Emerson T&amp;M | NI</MaintainerName>
+            <Messages xmlns:d4p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+            <PackageName>seqfile-documentation-tool-csv-teststand-2023-x64</PackageName>
+            <PackageRelationships />
+            <ProductName>MyProduct</ProductName>
+            <ReleaseNotes>This modified version of the Sequence File Documentation Tool adds support for creating a CSV file with tab-delimited strings.</ReleaseNotes>
+            <Section>Add-Ons</Section>
+            <Synopsis>sequence-file-doc-tool-with-csv</Synopsis>
+            <Version>1.0.0.1</Version>
+        </Distribution>
+    </Distributions>
+    <Feeds />
+    <DistributionGroups>
+        <DistributionGroup z:Id="i97">
+            <Distributions>
+                <Distribution z:Ref="i71" />
+            </Distributions>
+            <Name>Distribution Group</Name>
+            <PrebuildAnalysisEnabled>true</PrebuildAnalysisEnabled>
+            <StageDirectory>ProcessingStage</StageDirectory>
+        </DistributionGroup>
+    </DistributionGroups>
+    <TestStandMode>true</TestStandMode>
+    <PluginConfigurationOptions>
+        <ConfigurationOption z:Id="i98">
+            <Definition z:Id="i99">
+                <Description i:nil="true" />
+                <Name>TestStand Options</Name>
+            </Definition>
+            <HasDefaultValues>true</HasDefaultValues>
+            <Value z:Id="i100" i:type="DialogConfigurationOptionValue">
+                <Values>
+                    <ConfigurationOptionValue z:Id="i101" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i102" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i103" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i104" i:type="StringConfigurationOptionValue">
+                        <Value />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i105" i:type="StringConfigurationOptionValue">
+                        <Value>SupportVIs</Value>
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i106" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i107" i:type="StringConfigurationOptionValue">
+                        <Value />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i108" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i109" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i110" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i111" i:type="BooleanConfigurationOptionValue">
+                        <Value>true</Value>
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i112" i:type="BooleanConfigurationOptionValue">
+                        <Value>true</Value>
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i113" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i114" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i115" i:type="PathConfigurationOptionValue">
+                        <RelativePath />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i116" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i117" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i118" i:type="StringConfigurationOptionValue">
+                        <Value>[BootVolume]</Value>
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i119" i:type="StringConfigurationOptionValue">
+                        <Value />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i120" i:type="StringConfigurationOptionValue">
+                        <Value />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i121" i:type="StringConfigurationOptionValue">
+                        <Value />
+                    </ConfigurationOptionValue>
+                    <ConfigurationOptionValue z:Id="i122" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i123" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i124" i:type="BooleanConfigurationOptionValue" />
+                    <ConfigurationOptionValue z:Id="i125" i:type="BooleanConfigurationOptionValue" />
+                </Values>
+            </Value>
+        </ConfigurationOption>
+    </PluginConfigurationOptions>
+</Solution>

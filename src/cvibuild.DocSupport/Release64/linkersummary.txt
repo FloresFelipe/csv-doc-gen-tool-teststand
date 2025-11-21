@@ -1,0 +1,19 @@
+doc.obj
+cvistart.lib
+cvi.lib
+cviauto.lib
+kernel32.lib
+toolbox.obj
+tsapicvi.obj
+tsutil.obj
+user32.lib
+advapi32.lib
+gdi32.lib
+tsui.obj
+tsuisupp.obj
+uuid.lib
+CVI_UP_Product_Dependencies_Private_Object
+CVI_PKG_Product_Dependencies_Private_Object
+EXE Symbol Module
+Exports Module
+Resource Module
