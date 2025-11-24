@@ -44,7 +44,6 @@ cvibuild*/
 # Distribution packages
 *.zip
 *.tar.gz
-*.pbs
 
 # VSCode and other editor folders
 .vscode/
