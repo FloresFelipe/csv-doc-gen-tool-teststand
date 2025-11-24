@@ -36,6 +36,28 @@ csv-docgen-tool-teststand/
 
 ---
 
+## **Build Instructions for CSV Sequence File Documentation Tool**
+
+### Prerequisites
+- NI LabWindows/CVI
+- NI TestStand
+- Windows x64 environment
+
+### Steps
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-repo.git
+   ```
+2. Navigate to `src/` and open `DocSupport.cws` in CVI.
+3. Build the project:
+   - Select **Release x64** configuration.
+   - Build → Generate DLL.
+4. Verify output:
+   - `DocSupport.dll` should appear in `x64/`.
+5. Follow [Installation Steps](docs/README.md#installation-steps) to deploy.
+
+
+
 ## **Installation Steps**
 
 1. Copy the following files/folders to their respective **TestStand Public** destinations:
@@ -81,6 +103,15 @@ In the dialog that shows up, make sure **CSV (Tab Delimited)** is selected and c
 ![alt text](img/tool_dialog.png)
 
 ---
+
+## **Distribution**
+
+If your interested in building this solution as a package, I created a few Package Builder Solution files for you to use as a reference in the (distribution)[/distribution] directory.
+
+>[!NOTE] Before using NI Package Builder to build the packages, make sure you use the TestStand Version Selector to activate the target version of TestStand. NI Package Builder uses some pre-defined TestStand directories that change according to the currently activated version of TestStand.
+
+ - **CSV_DOCGEN_TOOL_TS2023_Q4_X64.pbs** - Builds a package compatible with TestStand 2023 Q4 (64-bit)
+ - **CSV_DOCGEN_TOOL_TS2025_Q3_X64.pbs** - Builds a package compatible with TestStand 2025 Q3 (64-bit)
 
 ## **Main CVI Code Modifications**
 
