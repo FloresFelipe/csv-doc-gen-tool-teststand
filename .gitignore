@@ -1,1 +1,6 @@
-*\ProcessingStage
+# Package Builder Staging Files
+*/ProcessingStage
+
+# CVI Temporary files and build artifacts
+src/cvibuid.DocSupport
+src/x64
