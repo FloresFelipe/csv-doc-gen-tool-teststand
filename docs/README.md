@@ -48,12 +48,37 @@ csv-docgen-tool-teststand/
 
 2. **Restart TestStand** to load the new tool.
 
+> [!NOTE]
+> `CSV_DocGen_Menu.ini` will be deleted from `<TestStandPublic>\Setup\ToolMenusToInstall` once TestStand launches and processes it.
+
 ---
+
+## **Uninstallation Steps**
+
+1. Add a copy of `CSV_DocGen_Menu.ini` to `<TestStandPublic>\Setup\ToolMenusToUninstall`.
+2. Delete the following files/folders:
+  - `<TestStandPublic>\Components\Tools\CSV_DocGen`
+  - `<TestStandPublic>\Components\Language\English\CSV_DocGen_Strings.ini`
+
+3. **Restart TestStand** to load the new tool.
+
+> [!NOTE]
+> `CSV_DocGen_Menu.ini` will be deleted from `<TestStandPublic>\Setup\ToolMenusToUninstall` once TestStand launches and processes it.  
+
+---
+
 
 ## **Usage**
 
-After installation, the tool will appear under **Tools → CSV Sequence File Documentation** in TestStand.  
-Select a sequence file and generate documentation in **CSV format**.
+First, make sure you have your target sequence file opena and selected as the active one.
+
+After installation, the tool will appear under **Tools → Sequence File Documentation (CSV)...** in TestStand.  
+
+[!Added Menu Item](img/added_menu_item.png)
+
+In the dialog that shows up, make sure **CSV (Tab Delimited)** is selected and click OK.
+
+![alt text](img/tool_dialog.png)
 
 ---
 
@@ -177,19 +202,35 @@ This sequence file implements the logic for generating **CSV documentation**. It
 - Tab-delimited strings are used internally, then converted to CSV.
 - Handles nested sequences and module parameters for completeness.
 
+## **Sample Output**
+
+Here is what the exported documentation looks like for the Computer Motherboard Sequence Example.
+
+### **Visual Studio Code**
+
+![Viewing in VSCode](img/vscode_output.gif)
+
+### **Excel**
+
+![Viewing in Excel](img/excel_output.gif)
+
 ---
 
 ## **Known Issues**
-1. **Unsupported Options for CSV**  
-   Some property display options (e.g., Show Locals, Show Globals) are disabled for CSV because they are not yet implemented.
-2. **Encoding Limitations**  
-   CSV output does not currently handle Unicode characters beyond UTF-8 properly.
-3. **Viewer Launch Behavior**  
-   Launching the external viewer after generation may fail if the default application for `.csv` files is not set.
-4. **Performance on Large Files**  
+1. **We call it CSV, but it is a tab-delimited file**  
+    - We decided to call it CSV to differentiate it from the current Text option, but the file contains a tab-delimited string file.
+    - We didn't use commas because there are some property values being strings separated by a comma, and that generates a conflict when converting it to a table in Excel.
+2. **Unsupported Options for CSV**  
+   - Some property display options (e.g., Show Locals, Show Globals) are disabled for CSV because they are not yet implemented.
+3. **Encoding Limitations**  
+   - CSV output does not currently handle Unicode characters beyond UTF-8 properly.
+4. **Viewer Launch Behavior**  
+   - Launching the external viewer after generation may fail if the default application for `.csv` files is not set.
+   - If Excel is your default application for CSV files, it will open the file, but not process the content correctly. You have to import the data in the file going to Data > From CSV/Text...
+5. **Performance on Large Files**  
    Parsing very large sequence files can cause noticeable delays due to single-threaded execution.
-5. **LabVIEW Module Parameters**  
-   Extraction logic assumes standard LabVIEW module parameter structure; custom modules may not be fully supported.
+6. **Unsuported Adapters Parameters**  
+   This version only supports LabVIEW and Sequence adapters. Parameters from other adapters, such as .NET, Python, and C/C++ DLLs won't show up.
 
 ---
 
@@ -205,15 +246,8 @@ This sequence file implements the logic for generating **CSV documentation**. It
 - **Customizable Output Format**  
   Enable user-defined delimiters, column ordering, and optional headers.
 - **Integration with Reporting Framework**  
-  Provide direct export to Excel or SystemLink for advanced reporting.
+  Provide direct export to Excel
 - **Enhanced Error Handling**  
   Add detailed logs and user-friendly messages for missing or invalid sequence files.
 
 ---
-
-## **Screenshot**
-
-![Project Folder](./docs/project Steps**
-- Document CVI changes in detail.
-- Add sample output files (CSV).
-- Include deployment instructions for different TestStand versions.
